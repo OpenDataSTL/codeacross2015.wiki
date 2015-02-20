@@ -1,6 +1,6 @@
 ###**How can open data, technology, and design help us build a better St. Louis together?  Tell us what you think!**
 
-We want input from everybody in the St. Louis region - even if you've never heard of OpenDataSTL before, **we welcome you** and we would love you to contribute to this wiki! 
+Even if you've never heard of OpenDataSTL before, **we welcome you** and we would love you to contribute to this wiki! 
 
 If you aren't comfortable using GitHub, you can send us a tweet at @OpenDataSTL, send us a [message on meetup](http://www.meetup.com/Open-Data-STL/events/220485202/), or just show up in person!
 
