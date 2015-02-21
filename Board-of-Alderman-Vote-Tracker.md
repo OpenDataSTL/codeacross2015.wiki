@@ -26,3 +26,5 @@ Want to help gather vote data from the City Journal PDFs? Put yer name here:
 | City Journal Vol | City Journal Issue | Your Name/GitHub Handle | Status      | Link to Final Data |
 |------------------|--------------------|-------------------------|-------------|--------------------|
 | 97               | 48                 | eleanortutt             | in progress |                    |
+
+**After working on this, I'm realizing data entry would be a lot easier if we created a simple form w/ Aldermanic names & check boxes that would then populate the database.  That should probably be the next step rather than more raw data entry!**
