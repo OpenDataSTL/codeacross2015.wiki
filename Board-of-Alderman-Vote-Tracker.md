@@ -19,7 +19,7 @@ Let me know (make a note here or tweet me @eleanortutt) if you decide to work on
 
 | City Journal Vol | City Journal Issue | Board Bill # | Vote Date | Vote Type | Alderman Last Name | Vote |
 |------------------|--------------------|--------------|-----------|-----------|--------------------|------|
-|  |   | can xref this w/ stuff later |  | type = committee, perfection, final passage | can xref w/ contact info later | vote = yes, no, present |           
+|  |   | can xref this w/ stuff later |  | type = committee, perfection, final passage | can xref w/ contact info later | vote = yes, no, present, abstain, no roll call |           
 
 Want to help gather vote data from the City Journal PDFs? Put yer name here:
 
