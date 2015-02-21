@@ -17,9 +17,9 @@ Let me know (make a note here or tweet me @eleanortutt) if you decide to work on
 - **Add info on other jurisdictions** - start a wiki page/notes/datasets for other municipalities
 - **Gather vote data from City Journal PDFs** - Records on how aldermen voted (yes, no, present) are buried within these PDFs: https://www.stlouis-mo.gov/government/departments/register/city-journal.cfm  We need to go through and make a table for each City Journal that includes (at a minimum) the following:
 
-| City Journal Vol | City Journal Issue | Board Bill # | Vote Date | Alderman Last Name | Vote | Final (T/F) |
-|------------------|--------------------|--------------|-----------|--------------------|------|-------------|
-
+| City Journal Vol | City Journal Issue | Board Bill # | Vote Date | Vote Type | Alderman Last Name | Vote |
+|------------------|--------------------|--------------|-----------|-----------|--------------------|------|
+|  |   | can xref this w/ stuff later |  | type = committee, perfection, final passage | can xref w/ contact info later | vote = yes, no, present |           
 
 Want to help gather vote data from the City Journal PDFs? Put yer name here:
 
