@@ -15,4 +15,4 @@ If you aren't comfortable using GitHub, you can send us a tweet at @OpenDataSTL,
 * Help with our [new OpenDataSTL website](http://opendatastl.github.io/) using Jekyll & GitHub Pages
 * Contribute food banks and food stamp eligibility screening questions to a [national project on food security](https://github.com/mRelief/mrelief_snap_screeners)
 * Extra project for us locally, [Liberate the Missouri Judicial Supplement](https://github.com/OpenDataSTL/codeacross2015/wiki/Liberate-the-Missouri-Judicial-Report-Supplement). This is a PDF report full of extremely useful statistical tables that need to be converted to CSV and logged with metadata.
-* St Louis Board of Alderman vote tracker. (https://github.com/OpenDataSTL/codeacross2015/wiki/Board-of-Alderman-Vote-Tracker)  
+* [St Louis Board of Alderman vote tracker.] (https://github.com/OpenDataSTL/codeacross2015/wiki/Board-of-Alderman-Vote-Tracker)  
