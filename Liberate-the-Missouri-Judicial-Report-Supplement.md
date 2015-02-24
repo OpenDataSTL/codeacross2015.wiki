@@ -19,6 +19,7 @@ Source = The source of the table. Should be second line of first header, after T
     
 # Important notes  
 Convert special character footnotes to numbered footnotes. See the [Table 95 metadata](https://github.com/OpenDataSTL/stl-datasets/blob/master/JudicialReportsFY14/Table095-municipal-warrants.md) for an example.  
+  
 *Here is the basic procedure I used for converting the table*  
 * Copy all text from the PDF and paste into Notepad++
 * Stripped out header information and footers
@@ -34,4 +35,11 @@ Convert special character footnotes to numbered footnotes. See the [Table 95 met
 * Paste into Excel. Convert from comma delimited text to data
 * Converted dashes to spaces.
 * Converted triple spaces to single dash
-* Fix column alignment
+* Fix column alignment  
+  
+*Possible software - Some cost $$$ but may have trials*  
+* Notepad++ (for RegEx)  
+* Excel (formulas to fill nulls)  
+* [Datawatch Monarch](http://www.datawatch.com/products/monarch/) (Able to do structured PDF extraction)?  
+* [FME](http://www.safe.com) (CSV to CSV attribute transformation)  
+* Python (CSV read/write and ```re``` for RegEx)  
